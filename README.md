@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [Ridics](github.com/narcisseuuh/ridics)
 
-- 🌱 I love **C++ and Rust**
+- 🌱 I love **C++, Rust (and my girlfriend obviously)**
 
 - 📫 How to reach me **augustin.perrin@telecom-sudparis.eu**
 
