@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm Narcisse</h1>
-<h3 align="center">A passionate Software Engineering Student from France</h3>
-
-- 🔭 I’m currently working on [Ridics](github.com/narcisseuuh/ridics)
+<h3 align="center">A Software Engineering Student from France</h3>
 
 - 🌱 I love **C++, Rust (and my girlfriend obviously)**
 
